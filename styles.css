@@ -25,7 +25,7 @@ body.project-page{--bg:#f5f1e6;--ink:#292d30;--muted:#777f86;--line:#cbcdcf}
 
 .stage{width:96%;margin:auto;max-width:1800px;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between}
 .electric header{border:0;padding:1.6vw 0 3vw;align-items:stretch}
-.electric h1{font-size:min(13.4vw,250px);line-height:.82;letter-spacing:-.095em;margin:.19em 0 0 -.055em}
+.electric h1{font:500 min(13.4vw,250px)/1 system-ui,sans-serif;font-kerning:normal;letter-spacing:-.045em;word-spacing:.035em;margin:.19em 0 0 -.055em}
 .intro-right{width:39%;display:flex;flex-direction:column;justify-content:space-between}
 .electric nav{justify-content:flex-end;font-size:clamp(16px,1.55vw,30px);letter-spacing:-.04em}
 .intro-right p{font-size:clamp(18px,2vw,38px);line-height:1.08;letter-spacing:-.045em;margin:1em 0 0}
@@ -41,7 +41,7 @@ body.project-page{--bg:#f5f1e6;--ink:#292d30;--muted:#777f86;--line:#cbcdcf}
 
 
 .electric :focus-visible{outline-color:currentColor}
-@media(max-width:850px){.stage{width:92%}.electric header{display:block;padding:24px 0}.electric h1{font-size:23vw}.intro-right{width:100%}.electric nav{margin:24px 0 0;justify-content:start}.intro-right p{max-width:440px}.electric main{grid-template-columns:repeat(2,1fr);gap:26px 3vw}.print{font-size:4.7vw}.electric footer{padding:44px 0 28px;flex-direction:column}}
+@media(max-width:850px){.stage{width:92%}.electric header{display:block;padding:24px 0}.electric h1{font-size:22vw}.intro-right{width:100%}.electric nav{margin:24px 0 0;justify-content:start}.intro-right p{max-width:440px}.electric main{grid-template-columns:repeat(2,1fr);gap:26px 3vw}.print{font-size:4.7vw}.electric footer{padding:44px 0 28px;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){.art span{transition:none}}
 
 .primary,.electric .primary{gap:clamp(14px,2vw,38px);font-weight:700;letter-spacing:-.035em}
@@ -66,3 +66,5 @@ footer{align-items:center;flex-wrap:wrap}
 .channel{align-items:center;border-top:1px solid var(--line);padding:25px 0}
 .channel span{letter-spacing:0}
 @media(max-width:700px){.shell header{align-items:start;flex-direction:column;gap:22px}.primary,.electric .primary{width:100%;justify-content:space-between;font-size:15px;gap:6px}.bio{display:flex;flex-direction:column;gap:30px}.bio img{max-height:42vh}.career li{grid-template-columns:1fr;gap:6px}.career li>span{margin-left:7%}.career li>div{margin-left:6px}.channel{grid-template-columns:1fr auto}.channel span{grid-column:1/-1}.channel b{font-size:clamp(19px,5.8vw,30px)}}
+
+.shell header .brand{font-family:system-ui,sans-serif;font-weight:500;letter-spacing:-.025em}
