@@ -43,3 +43,26 @@ body.project-page{--bg:#f5f1e6;--ink:#292d30;--muted:#777f86;--line:#cbcdcf}
 .electric :focus-visible{outline-color:currentColor}
 @media(max-width:850px){.stage{width:92%}.electric header{display:block;padding:24px 0}.electric h1{font-size:23vw}.intro-right{width:100%}.electric nav{margin:24px 0 0;justify-content:start}.intro-right p{max-width:440px}.electric main{grid-template-columns:repeat(2,1fr);gap:26px 3vw}.print{font-size:4.7vw}.electric footer{padding:44px 0 28px;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){.art span{transition:none}}
+
+.primary,.electric .primary{gap:clamp(14px,2vw,38px);font-weight:700;letter-spacing:-.035em}
+.primary [aria-current]{text-decoration:underline;text-underline-offset:.28em}
+.archive{font:400 12px Arial;letter-spacing:0;color:#5d5a52}
+footer{align-items:center;flex-wrap:wrap}
+.electric footer .archive{order:1}
+.electric footer a:nth-child(2){order:2}
+.personal{min-height:60vh;margin:clamp(48px,7vw,100px) auto}
+.personal h1{font-size:clamp(46px,8vw,110px);line-height:1;letter-spacing:-.075em;margin:0 0 42px}
+.bio{display:grid;grid-template-columns:42% 1fr;gap:8%;align-items:center}
+.bio img{width:100%;max-height:66vh;object-fit:contain}
+.personal p{font:clamp(18px,1.55vw,23px)/1.48 Georgia;max-width:48ch}
+.career{padding:0;list-style:none}
+.career li,.channel{display:grid;grid-template-columns:23% 1fr auto}
+.career li>div{border-left:1px solid #aaa698;padding:0 0 42px 7%;position:relative}
+.career li:last-child>div{border-color:transparent;padding-bottom:0}
+.career li>div:before{content:'';position:absolute;width:11px;height:11px;background:#20211d;border-radius:50%;left:-6px;top:9px}
+.career span,.channel span{font:14px/2 monospace}
+.career h2,.channel{font-size:clamp(22px,3vw,40px);letter-spacing:-.05em;margin:0 0 7px}
+.career p{font-size:18px;margin:10px 0 0}
+.channel{align-items:center;border-top:1px solid var(--line);padding:25px 0}
+.channel span{letter-spacing:0}
+@media(max-width:700px){.shell header{align-items:start;flex-direction:column;gap:22px}.primary,.electric .primary{width:100%;justify-content:space-between;font-size:15px;gap:6px}.bio{display:flex;flex-direction:column;gap:30px}.bio img{max-height:42vh}.career li{grid-template-columns:1fr;gap:6px}.career li>span{margin-left:7%}.career li>div{margin-left:6px}.channel{grid-template-columns:1fr auto}.channel span{grid-column:1/-1}.channel b{font-size:clamp(19px,5.8vw,30px)}}
