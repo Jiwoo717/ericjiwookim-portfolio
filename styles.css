@@ -82,3 +82,18 @@ footer{align-items:center;flex-wrap:wrap}
     100% {transform:translateY(0)}
   }
 }
+
+/* Scale the entire desktop composition together, keeping the poster proportions. */
+@media (min-width:851px) and (min-height:500px){
+  .stage{width:min(96vw,150dvh,1800px);min-height:100dvh;container-type:inline-size}
+  .electric header{padding:1.2cqw 0 1.8cqw}
+  .electric h1{font-size:12.4cqw;margin-top:.04em}
+  .electric .primary{font-size:max(14px,1.5cqw);gap:1.8cqw}
+  .intro-right{width:42%}
+  .intro-right p{font-size:max(15px,1.88cqw);margin-top:.65em}
+  .electric main{gap:1cqw;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .print{font-size:2.48cqw}
+  .print small{margin:.45em 0 .12em}
+  .art span{font-size:max(15px,1.5cqw)}
+  .electric footer{padding:1.7cqw 0 1.4cqw;font-size:max(14px,1.4cqw);gap:1cqw}
+}
