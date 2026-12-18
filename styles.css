@@ -112,3 +112,18 @@ footer{align-items:center;flex-wrap:wrap}
 .slides img{display:block;width:100%;height:clamp(220px,53vw,540px);object-fit:contain;background:white;cursor:zoom-in}
 .slides figcaption{font-size:13px;padding:10px 0}
 @media(max-width:480px){.controls{margin-left:auto}.slides img{height:65vw}}
+
+/* Work gallery */
+.collection{min-width:0}
+#work{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 3cqw)/4);gap:1cqw;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;counter-reset:project;scrollbar-width:none}
+#work::-webkit-scrollbar{display:none}
+#work .print{scroll-snap-align:start;counter-increment:project;min-width:0;overflow-wrap:anywhere}
+#work .print:focus-visible{outline-offset:-3px}
+#work small:before{content:counter(project,decimal-leading-zero)}
+.browse:not([hidden]){display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-bottom:10px}
+.browse output{font:13px monospace;margin-right:5px}
+.browse button{font-size:20px;line-height:1;background:none;border:1px solid;color:inherit;width:40px;height:34px;cursor:pointer}
+.browse button:disabled{opacity:.35;cursor:default}
+.browse button:enabled:hover{background:#191916;color:#f5f1e6}
+@media(min-width:851px){.stage:has(.browse:not([hidden])){width:min(96vw,141dvh,1800px)}}
+@media(max-width:850px){.stage{container-type:inline-size}#work{grid-auto-columns:48.5%;gap:3%}.browse button{height:42px;width:44px}}
