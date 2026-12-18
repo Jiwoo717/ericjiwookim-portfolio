@@ -127,3 +127,10 @@ footer{align-items:center;flex-wrap:wrap}
 .browse button:enabled:hover{background:#191916;color:#f5f1e6}
 @media(min-width:851px){.stage:has(.browse:not([hidden])){width:min(96vw,141dvh,1800px)}}
 @media(max-width:850px){.stage{container-type:inline-size}#work{grid-auto-columns:48.5%;gap:3%}.browse button{height:42px;width:44px}}
+
+/* Temporary gallery previews */
+#work article b{position:absolute;bottom:5%;left:7%;font:600 clamp(10px,1cqw,17px) monospace;letter-spacing:.08em;text-transform:uppercase;background:#f5f1e6;color:#191916;padding:.45em .7em}
+.routes{background:repeating-radial-gradient(circle at 0 70%,#211956 0 3%,#ff6546 3.2% 6%)}
+.waves{background:repeating-radial-gradient(ellipse 85% 38% at 75% 45%,#c7ff45 0 4%,#164b39 4.4% 7%)}
+.dots{background:radial-gradient(circle,#ffd3ed 58%,transparent 60%) center/20% 12.84%,#3133da}
+.lines{background:repeating-linear-gradient(125deg,#191919 0 4%,transparent 4.2% 8%),linear-gradient(45deg,#ffc32f 50%,#fba2cf 50%)}
