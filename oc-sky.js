@@ -250,9 +250,15 @@
    const height=[.35,1.95,.05,1.4,.82,2.25][i];
    cloud(left,4+height*Math.max(4,H*.039),i%2||rain?1:2);
   }
-  if(rain)for(let i=0;i<W*.7;i++){
-   const a=(i*47+Math.floor(t*5))%W,b=(i*31+Math.floor(t*(46+i%3*6)))%ground;
-   if(a<W*.17||a>W*.83||b<H*.2||b>H*.82)rect(a,b,1,3,i%4?1:2);
+  if(rain){
+   ctx.save();
+   ctx.globalAlpha=.8;
+   const rainTime=t*.88;
+   for(let i=0;i<W*.7;i++){
+    const a=(i*47+Math.floor(rainTime*5))%W,b=(i*31+Math.floor(rainTime*(46+i%3*6)))%ground;
+    if(a<W*.17||a>W*.83||b<H*.2||b>H*.82)rect(a,b,1,3,i%4?1:2);
+   }
+   ctx.restore();
   }
   if(wind)for(let i=0;i<12;i++){
    const a=(i*67+t*48)%(W+42)-42,b=i%2?ground-4-i*2:4+i*2;
