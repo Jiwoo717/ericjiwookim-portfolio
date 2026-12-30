@@ -298,7 +298,7 @@
   conditions.value=skyName;period.value=part;temp.value=f;
   if(!conditions.value)conditions.value='clear';
   if(!period.value)period.value='morning';
-  controls.hidden=false;
+  document.getElementById('weather-tools').hidden=false;
   document.querySelector('#oc-weather strong').textContent='OC · Preview';
   document.getElementById('oc-weather').removeAttribute('title');
   controls.addEventListener('input',simulate);
